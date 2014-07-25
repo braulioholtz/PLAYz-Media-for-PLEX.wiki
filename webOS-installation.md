@@ -1,9 +1,3 @@
-Hi Simon,
-
-I'd like to upload the below instruction set to the wiki page here based on content from the plex forums, so users don't need to do a lot of digging in the forum as it quickly expands. Unfortunately it appears the wiki page is locked. Thanks!
-
------
-
 Welcome to the PLEX for LG Home Theater wiki!
 
 Some quick instructions to get this application up and running on an LG 2014 WebOS television. The below instructions were provided by Plex Forum users yepecece, allof21, and fkick.
