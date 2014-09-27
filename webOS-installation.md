@@ -1,5 +1,4 @@
 # Welcome to the PLAYz Media wiki!
-***
 
 ## WebOS Installation
 
