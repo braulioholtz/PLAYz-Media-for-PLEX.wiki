@@ -1,6 +1,6 @@
 # Welcome to the PLAYz Media wiki!
 
-## WebOS Installation
+## webOS Installation
 
 Some quick instructions to get this application up and running on an LG 2014 WebOS television. The below instructions were provided by Plex Forum users yepecece, allof21, and fkick.
 
