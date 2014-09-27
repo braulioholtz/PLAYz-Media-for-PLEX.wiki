@@ -1,14 +1,17 @@
-Welcome to the PLEX for LG Home Theater wiki!
+# Welcome to the PLAYz Media wiki!
+***
+
+## WebOS Installation
 
 Some quick instructions to get this application up and running on an LG 2014 WebOS television. The below instructions were provided by Plex Forum users yepecece, allof21, and fkick.
 
-## Getting Started: Setup An LG Developer Account and Download the SDK
+### Getting Started: Setup An LG Developer Account and Download the SDK
 1) Install Webos SDK (only SDK-CLI) and Oracle JDK
 [http://developer.lge.com/webOSTV/sdk/web-sdk/sdk-installation/](http://developer.lge.com/webOSTV/sdk/web-sdk/sdk-installation/)
 [http://www.oracle.com/technetwork/java/javase/downloads/index.html](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 [http://developer.lge.com/webOSTV/sdk/web-sdk/](http://developer.lge.com/webOSTV/sdk/web-sdk/)
 
-## Download the GitHub zip and prep your ipk 
+### Download the GitHub zip and prep your ipk 
 1) Visit [https://github.com/simonjhogan/PLEX-for-LG-Home-Theater](https://github.com/simonjhogan/PLEX-for-LG-Home-Theater) and download the repository as a zip file. Uncompress this zip.
 
 2) Open the **webOS TV CLI** created by the LG SDK. This will populate a Terminal Prompt. To create your appinfo.json file, enter the code below:
@@ -38,7 +41,7 @@ Copy your test app folder to the last folder
 
 12) Go to home TV menu and look for your test app
 
-## To Modify Your Test App 
+### To Modify Your Test App 
 1) Download the latest version of the github project. Follow the directions above to create a new ipk.
  
 2) Once you have your new ipk, login to LG’s developer site and visit the App Test section. [http://developer.lge.com/apptest/retrieveApptestListView.dev#%23%23](http://developer.lge.com/apptest/retrieveApptestListView.dev#%23%23)
