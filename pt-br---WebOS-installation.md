@@ -1,4 +1,3 @@
-Some quick instructions to get this application up and running on an LG 2014 WebOS television. The below instructions were provided by Plex Forum users yepecece, allof21, and fkick.
 Algumas instruções rápidas para instalar e funcionar este aplicativo numa TV LG WebOS. As instruções abaixo foram fornecidas pelos usuários do Fórum do Plex yepecece, allof21, e fkick.
 
 ### Introdução: Configurando uma conta LG Developer Account e fazendo o Download do SDK
